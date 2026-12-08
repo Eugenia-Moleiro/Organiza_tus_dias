@@ -44,6 +44,40 @@
             <section id="contacto">
                     <h2>Contactanos</h2>
                     <p>¿Tenés alguna consulta o sugerencia? Nos gustaría conocerte.</p>
+                    <form>
+                        <label for="nombre">Nombre:</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                        <br>
+                        <br>
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email">
+                        <br>
+                        <br>
+                        <label for="telefono">Teléfono:</label>
+                        <input type="tel" id="telefono" name="telefono">
+                        <br>
+                        <br>
+                        <label for="mensaje">Mensaje:</label>
+                        <textarea id="mensaje" name="mensaje" required></textarea>
+                        <br>
+                        <br>
+                        <label for="motivo">Motivo de la consulta:</label>
+                        <select id="motivo" name="motivo" required>
+                            <option value="" disabled selected hidden>Seleccioná un motivo</option>
+                            <option value="comidas">Planificación de comidas</option>
+                            <option value="compras">Organización de compras</option>
+                            <option value="tareas">Tareas del hogar</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                        <br>
+                        <br>
+                        <input type="checkbox" id="novedades" name="novedades" value="si">
+                        <label for="novedades">Quiero recibir novedades y consejos.</label>
+                        <br>
+                        <br>
+                        <button type="submit">Enviar</button>
+                        <button type="reset">Limpiar</button>
+                    </form>
             </section>
     </main>
 
