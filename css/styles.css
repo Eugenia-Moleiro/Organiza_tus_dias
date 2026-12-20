@@ -1,0 +1,125 @@
+/* Estilos generales */
+body {
+    background-color: #F7F5EF;
+    color: #3F4840;
+    font-family: "Lato", serif;
+}
+/* Titulos */
+/* Titulo principal */
+h1 {
+    font-family: "Playfair Display", serif;
+    font-size: 40px;
+    color: #B56D78;
+}
+/* Secciones - intro */
+h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 32px;
+    color: #B56D78;
+}
+/* Subsecciones - Cards */
+h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 24px;
+    color: #B56D78;
+}
+
+/* Encabezado pagina principal*/
+header {
+    background-color: #E8EDE5;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Menú de navegación */
+nav a {
+    display: inline-block;
+    color: #3F4840;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 5px;
+    padding: 10px 16px;
+    border: 1px solid #B8C5B3;
+    border-radius: 8px;
+}
+
+/* Efecto al pasar el mouse por el menú */
+nav a:hover {
+    background-color: #DCE5D8;
+    color: #B56D78;
+}
+
+/* Contenido principal */
+main {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Secciones */
+section {
+    margin-bottom: 40px;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+/* Imágenes */
+/* Imagen principal */
+#imagen-principal {
+    width: 80%;
+    max-width: 900px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Botón principal */
+#boton-principal {
+    display: inline-block;
+    background-color: #8FA58B;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 12px 24px;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+/* Efecto al pasar el mouse por el botón */
+#boton-principal:hover {
+    background-color: #71896E;
+    color: white;
+}
+
+/* Tarjetas */
+article {
+    background-color: #FFFFFF;
+    padding: 20px;
+    border: 1px solid #E5E5DC;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+/* Distribución de las tarjetas */
+.contenedor-tarjetas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Tamaño de las tarjetas */
+.contenedor-tarjetas article {
+    flex: 1 1 calc(50% - 20px);
+    box-sizing: border-box;
+    min-width: 0;
+}
+
+/* Diseño para pantallas chicas - responsive */
+@media (max-width: 600px) {
+    .contenedor-tarjetas article {
+        flex: 1 1 100%;
+    }
+}

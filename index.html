@@ -3,7 +3,13 @@
 
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Organizá tus días</title>
+    <!-- Conectar a Google Fonts -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 
 <body>
@@ -21,13 +27,16 @@
             <section id="inicio">
                 <h2>Organizá tu vida cotidiana en un solo lugar</h2>
                 <p>Planificá tus comidas, organizá tus compras y compartí las tareas del hogar de manera simple.</p>
-                <img src="assets/img/organizacion_hogar.png" alt="Agenda semanal, lista de compras y calendario para organizar el hogar">
+                <img id="imagen-principal"src="assets/img/organizacion_hogar.png" alt="Agenda semanal, lista de compras y calendario para organizar el hogar">
                 <br>
-                <a href="#funcionalidades">Empezar a organizarme</a>
+                <a href="#funcionalidades" id="boton-principal">Empezar a organizarme</a>
             </section>
             <section id="funcionalidades">
                 <h2>Todo lo que necesitás para organizarte</h2>
                 <p>Encontrá en un solo lugar las herramientas para organizar tu día a día.</p>
+
+                <div class="contenedor-tarjetas">
+
                 <article>
                     <!-- Comidas -->
                     <h3>Organizá tus comidas</h3>
@@ -53,6 +62,7 @@
                     <p>Planificá tus actividades y no te pierdas nada importante.</p>
                     <a href="calendario.html">Ingresar</a>
                 </article>
+                </div>
             </section>
             <section id="contacto">
                     <h2>Contactanos</h2>
