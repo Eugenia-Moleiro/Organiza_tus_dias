@@ -4,107 +4,57 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Organizá tus días</title>
-    <!-- Conectar a Google Fonts -->
+    <title>Organizá tus días - Inicio</title>
+    
+    <!-- Google Fonts seleccionados -->
      <link rel="preconnect" href="https://fonts.googleapis.com">
      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-     <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/styles.css">
+     <link href="https://fonts.googleapis.com/css2?family=Mali:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    
+     <!-- Estilos personalizados -->
+     <link rel="stylesheet" href="css/styles.css">
 </head>
 
 <body>
     <header>
         <!-- Encabezado y menu de navegación -->
-        <h1>Organizá tus días</h1>
-        <nav>
+        <div class="navbar">
+        <h1 class="logo">Organizá tus días</h1>
+        <nav class="nav-links">
             <a href="#inicio">Inicio</a>
-            <a href="#funcionalidades">Empezar a organizarme</a>
-            <a href="#contacto">Contacto</a>
+            <a href="funcionalidades.html">Secciones</a>
+            <a href="galeria.html">Galería</a>
+            <a href="contacto.html">Contacto</a>
         </nav>
+        </div>
     </header>
-    <main>
+    
+    <main class="pagina-inicio">
         <!-- Contenido principal -->
             <section id="inicio">
                 <h2>Organizá tu vida cotidiana en un solo lugar</h2>
+
                 <p>Planificá tus comidas, organizá tus compras y compartí las tareas del hogar de manera simple.</p>
-                <img id="imagen-principal"src="assets/img/organizacion_hogar.png" alt="Agenda semanal, lista de compras y calendario para organizar el hogar">
-                <br>
-                <a href="#funcionalidades" id="boton-principal">Empezar a organizarme</a>
-            </section>
-            <section id="funcionalidades">
-                <h2>Todo lo que necesitás para organizarte</h2>
-                <p>Encontrá en un solo lugar las herramientas para organizar tu día a día.</p>
-
-                <div class="contenedor-tarjetas">
-
-                <article>
-                    <!-- Comidas -->
-                    <img src="assets/img/planifica_comidas.png" alt="Planificación semanal de comidas"> 
-                    <h3>Planificá tus comidas</h3>
-                    <p>Planificá los menús de la semana y encontrá ideas para tus comidas diarias.</p>
-                    <a href="comidas.html">Ingresar</a>
-                </article>
-                <article>                 
-                    <!-- Compras -->
-                    <img src="assets/img/organiza_compras.png" alt="Lista de compras organizada"> 
-                    <h3>Organizá tus compras</h3>
-                    <p>Generá listas de compras y compartilas con tu familia o amigos.</p>
-                    <a href="compras.html">Ingresar</a>
-                </article>
-                <article>
-                    <!-- Tareas del hogar -->
-                    <h3>Gestioná y compartí las tareas del hogar</h3>
-                    <p>Asigná tareas a los miembros de tu hogar y llevá un control de su cumplimiento.</p>
-                    <a href="tareas.html">Ingresar</a>
-                </article>
-                <article>
-                    <!-- Calendario -->
-                    <h3>Planeá tus actividades</h3>
-                    <p>Planeá tus actividades diarias y no te pierdas nada importante.</p>
-                    <a href="calendario.html">Ingresar</a>
-                </article>
-                </div>
-            </section>
-            <section id="contacto">
-                    <h2>Contactanos</h2>
-                    <p>¿Tenés alguna consulta o sugerencia? Nos gustaría conocerte.</p>
-                    <form>
-                        <label for="nombre">Nombre:</label>
-                        <input type="text" id="nombre" name="nombre" required>
-                        <br>
-                        <br>
-                        <label for="email">Email:</label>
-                        <input type="email" id="email" name="email" required>
-                        <br>
-                        <br>
-                        <label for="telefono">Teléfono:</label>
-                        <input type="tel" id="telefono" name="telefono">
-                        <br>
-                        <br>
-                        <label for="mensaje">Mensaje:</label>
-                        <textarea id="mensaje" name="mensaje" required></textarea>
-                        <br>
-                        <br>
-                        <label for="motivo">Motivo de la consulta:</label>
-                        <select id="motivo" name="motivo" required>
-                            <option value="" disabled selected hidden>Seleccioná un motivo</option>
-                            <option value="comidas">Planificación de comidas</option>
-                            <option value="compras">Organización de compras</option>
-                            <option value="tareas">Tareas del hogar</option>
-                            <option value="otro">Otro</option>
-                        </select>
-                        <br>
-                        <br>
-                        <input type="checkbox" id="novedades" name="novedades" value="si">
-                        <label for="novedades">Quiero recibir novedades y consejos.</label>
-                        <br>
-                        <br>
-                        <button type="submit">Enviar</button>
-                        <button type="reset">Limpiar</button>
-                    </form>
-            </section>
+                
+                <a href="funcionalidades.html" id="boton-principal">Empezar a organizarme</a>
+            </section>           
     </main>
 <footer>
+    <!-- Footer -->
+     <ul class="footer-nav">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="funcionalidades.html">Secciones</a></li>
+        <li><a href="galeria.html">Galería</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+     </ul>
+     <div class="footer-social">
+        <a href="#" aria-label="Instagram"
+          ><i class="fa-brands fa-instagram"></i
+        ></a>
+        <a href="#" aria-label="Facebook"
+          ><i class="fa-brands fa-facebook"></i
+        ></a>
+      </div>
       <p>© 2026 Organizá tus días. Todos los derechos reservados.</p>
 </footer>
 </body>

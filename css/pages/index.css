@@ -1,0 +1,89 @@
+/* ==========================================================================
+   INDEX (index.html) 
+   ========================================================================== */
+
+
+/* Pagina principal */
+#inicio {
+    width: 100%;
+    min-height: 75vh;
+    background-image: linear-gradient(
+        rgba(44, 24, 16, 0.60),
+        rgba(44, 24, 16, 0.60)
+    ), url("../../assets/img/organizacion_hogar.png");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 2rem;
+    gap: 1.2rem;
+    border-radius: 0;
+}
+
+/* Título de la pagina principal */
+#inicio h2 {
+    color: #FFFFFF;
+    font-size: 2.5rem;
+    max-width: 850px;
+    line-height: 1.2;
+}
+
+
+
+/* Descripción de la pagina principal */
+#inicio p {
+    color: #FFFFFF;
+    max-width: 500px;
+    font-size: 1.1rem;
+}
+
+/* Botón principal */
+#boton-principal {
+    display: inline-block;
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.8rem 1.8rem;
+    border-radius: 30px;
+    margin-top: 15px;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+/* Efecto al pasar el mouse */
+#boton-principal:hover {
+    background-color: var(--color-dark);
+    transform: translateY(-2px);
+}
+
+/* Responsive - Adaptación para pantallas pequeñas */
+@media (max-width: 768px) {#inicio {
+    padding: 1.5rem 0;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+#inicio h2 {
+    font-size: 1.5rem;
+    max-width: 90%;
+    margin: 0 auto;
+}
+
+#inicio p {
+    font-size: 0.9rem;
+    max-width: 85%;
+    margin: 0 auto;
+}
+}
+
+/* Color del logo en el encabezado */
+header .logo {
+    color: #FFFFFF;
+}
+
+#inicio {
+    margin-bottom: 0;
+}

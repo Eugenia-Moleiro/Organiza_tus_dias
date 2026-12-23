@@ -1,3 +1,13 @@
+
+@import url('general.css');
+@import url('pages/index.css');
+@import url('pages/calendario.css');
+@import url('pages/comidas.css');
+@import url('pages/compras.css');
+@import url('pages/tareas.css');
+
+
+
 /* Estilos generales */
 body {
     background-color: #F7F5EF;
@@ -5,15 +15,15 @@ body {
     font-family: "Lato", serif;
 }
 /* Titulos */
-/* Titulo principal */
+/* Títulos principales */
 h1 {
-    font-family: "Playfair Display", serif;
+    font-family: var(--font-heading);
     font-size: 40px;
-    color: #B56D78;
+    color: var(--color-accent);
 }
 /* Secciones - intro */
-h2 {
-    font-family: "Playfair Display", serif;
+*h2 {
+   font-family: "Playfair Display", serif;
     font-size: 32px;
     color: #B56D78;
 }
@@ -24,37 +34,7 @@ h3 {
     color: #B56D78;
 }
 
-/* Encabezado pagina principal*/
-header {
-    background-color: #E8EDE5;
-    padding: 20px;
-    text-align: center;
-}
 
-/* Menú de navegación */
-nav a {
-    display: inline-block;
-    color: #3F4840;
-    text-decoration: none;
-    font-weight: bold;
-    margin: 5px;
-    padding: 10px 16px;
-    border: 1px solid #B8C5B3;
-    border-radius: 8px;
-}
-
-/* Efecto al pasar el mouse por el menú */
-nav a:hover {
-    background-color: #DCE5D8;
-    color: #B56D78;
-}
-
-/* Contenido principal */
-main {
-    padding: 20px;
-    max-width: 1200px;
-    margin: 0 auto;
-}
 
 /* Secciones */
 section {
@@ -64,11 +44,7 @@ section {
 }
 
 /* Imágenes */
-/* Imagen principal */
-#imagen-principal {
-    width: 80%;
-    max-width: 900px;
-}
+
 
 img {
     max-width: 100%;
@@ -146,3 +122,5 @@ article {
     object-fit: cover;
     border-radius: 8px;
 }
+
+/* Seccion de contacto */

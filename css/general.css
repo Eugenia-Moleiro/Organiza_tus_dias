@@ -1,0 +1,220 @@
+PASO 2: las variables y el reset.
+
+
+:root {
+    --color-primary: #8FA58B;
+    /* Verde salvia para botones y acentos */
+
+    --color-dark: #3F4840;
+    /* Verde grisáceo para textos */
+
+    --color-accent: #B56D78;
+    /* Rosa suave para detalles */
+
+    --color-bg: #F7F5EF;
+    /* Fondo crema */
+
+    --color-white: #FFFFFF;
+
+    --font-heading: 'Mali', italic;
+    --font-body: 'Poppins', sans-serif;
+
+    --max-width: 1200px;
+}
+
+/* Estilos generales del documento */
+body {
+    margin: 0;
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+    font-family: var(--font-body);
+    background-color: var(--color-bg);
+    color: var(--color-dark);
+    line-height: 1.6;
+}
+
+
+
+/* Botones reutilizables */
+.btn {
+    display: inline-block;
+    padding: 0.8rem 1.8rem;
+    border: none;
+    border-radius: 30px;
+    font-family: var(--font-body);
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+/* Botón principal */
+.btn-primary {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+}
+
+.btn-primary:hover {
+    background-color: var(--color-dark);
+    transform: translateY(-2px);
+}
+
+/* Botón secundario */
+.btn-secondary {
+    background-color: transparent;
+    color: var(--color-primary);
+    border: 2px solid var(--color-primary);
+}
+
+.btn-secondary:hover {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+}
+
+
+/* Títulos principales de las páginas */
+.page-title {
+    text-align: center;
+    font-size: 2.2rem;
+    margin: 2.5rem 0;
+    color: var(--color-accent);
+}
+
+
+/* Header y navegación */
+header {
+    background-color: #354238;
+    padding: 0.5rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+/* Contenedor principal de la página de inicio */
+.pagina-inicio {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    flex: 0 0 auto;
+}
+
+/* Contenedor de navegación */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: var(--max-width);
+    margin: 0 auto;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+/* Nombre del sitio */
+.logo {
+    font-family: var(--font-heading);
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--color-white);
+}
+
+/* Menú de navegación */
+.nav-links {
+    display: flex;
+    gap: 1.8rem;
+}
+
+.nav-links a {
+    color: white;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    transition: color 0.2s;
+    text-decoration: none;
+}
+
+/* Efecto al pasar el mouse */
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--color-accent);
+}
+
+
+/* Footer */
+footer {
+    background-color: #354238;
+    color: white;
+    text-align: center;
+    padding: 2.5rem 1rem;
+    margin-top: auto;
+}
+
+/* Navegación del footer */
+.footer-nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin: 0 0 1rem;
+    padding: 0;
+    list-style: none;
+}
+
+/* Enlaces del footer */
+.footer-nav a,
+.footer-social a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.footer-nav a:hover,
+.footer-social a:hover {
+    color: var(--color-accent);
+}
+
+/* Redes sociales */
+.footer-social {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.2rem;
+    margin-top: 1rem;
+    font-size: 1.2rem;
+}
+
+/* Responsive - Diseño adaptable a pantallas pequeñas */
+@media (max-width: 768px) {
+
+    /* Encabezado */
+    .navbar {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        gap: 0.5rem;
+    }
+
+    .logo {
+        font-size: 1.4rem;
+        margin: 0;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 0.8rem 1.2rem;
+    }
+
+    .nav-links a {
+        font-size: 0.85rem;
+    }
+
+    /* Footer */
+    .footer-nav {
+        gap: 0.8rem 1.2rem;
+    }
+}
