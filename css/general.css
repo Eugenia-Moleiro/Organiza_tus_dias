@@ -86,6 +86,8 @@ body {
 
 /* Header y navegación */
 header {
+    width: 100%;
+    box-sizing: border-box;
     background-color: #354238;
     padding: 0.5rem 2rem;
     position: sticky;
@@ -145,6 +147,8 @@ header {
 
 /* Footer */
 footer {
+    width: 100%;
+    box-sizing: border-box;
     background-color: #354238;
     color: white;
     text-align: center;

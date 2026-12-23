@@ -6,6 +6,7 @@
 /* Pagina principal */
 #inicio {
     width: 100%;
+    box-sizing: border-box;
     min-height: 75vh;
     background-image: linear-gradient(
         rgba(44, 24, 16, 0.60),
