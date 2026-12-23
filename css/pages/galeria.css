@@ -1,0 +1,51 @@
+/* Sección Galería */
+
+#galeria {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+/* Cuadrícula de imágenes */
+.gallery_section {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+}
+
+/* Imágenes de la galería */
+.gallery-item {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+     transition: transform 0.3s ease;
+}
+
+.gallery-item:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+/* Tablets */
+@media (max-width: 900px) {
+    .gallery_section {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Responsive - Celulares */
+@media (max-width: 500px) {
+    #galeria {
+        padding: 1.5rem 1rem;
+    }
+
+    .gallery_section {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .gallery-item {
+        height: 250px;
+    }
+}
