@@ -5,6 +5,8 @@
 @import url('pages/comidas.css');
 @import url('pages/compras.css');
 @import url('pages/tareas.css');
+@import url('pages/funcionalidades.css');
+@import url('pages/contacto.css');
 
 
 
@@ -70,57 +72,4 @@ img {
     color: white;
 }
 
-/* Tarjetas */
-article {
-    background-color: #FFFFFF;
-    padding: 20px;
-    border: 1px solid #E5E5DC;
-    border-radius: 12px;
-    margin-bottom: 20px;
-}
 
-/* Distribución de las tarjetas */
-.contenedor-tarjetas {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 20px;
-}
-
-/* Tamaño de las tarjetas */
-.contenedor-tarjetas article {
-    flex: 1 1 calc(50% - 20px);
-    box-sizing: border-box;
-    min-width: 0;
-}
-
-/* Diseño para pantallas chicas - responsive */
-@media (max-width: 600px) {
-    .contenedor-tarjetas article {
-        flex: 1 1 100%;
-    }
-}
-
-/* Botones de las tarjetas */
-.contenedor-tarjetas article a {
-    display: inline-block;
-    background-color: #8FA58B;
-    color: white;
-    text-decoration: none;
-    font-weight: bold;
-    padding: 10px 20px;
-    border-radius: 8px;
-}
-/* Efecto al pasar el mouse por los botones */
-.contenedor-tarjetas article a:hover {
-    background-color: #71896E;
-    color: white;
-}
-/* Imágenes de las tarjetas */
-.contenedor-tarjetas article img {
-    width: 100%;
-    height: 200px;
-    object-fit: cover;
-    border-radius: 8px;
-}
-
-/* Seccion de contacto */
